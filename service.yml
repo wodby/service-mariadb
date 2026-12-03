@@ -5,17 +5,17 @@ title: MariaDB
 guidance: GUIDANCE.md
 options:
 - version: '12.3'
-  tag: 12.3-r24
-  digest: sha256:67487b6e8e600cdc6ad225ac9ad7915aa55e154a7ab5f58410925d0d745b4e9b
+  tag: 12.3-r25
+  digest: sha256:050fa9189a0b773f0ff8a7337ac1e5d43fcb271ca26ee8c648c6a86654a0d23c
   eol: '2029-06-12T00:00:00+00:00'
 - version: '11.8'
-  tag: 11.8-r24
-  digest: sha256:aef69f31e9b9842bba6a5cd8cffe1c5f788c1f4390ab0e931397fbb7fe817288
+  tag: 11.8-r25
+  digest: sha256:4957ca2b09dd6e3f1f636ee46467f3a6fc04ecddd88623059871f5c16f5a426a
   default: true
   eol: '2028-06-04T00:00:00+00:00'
 - version: '11.4'
-  tag: 11.4-r24
-  digest: sha256:0e8b3b281365078c89359280114bf53e3a717219c79bfc9960ebe1bad537359e
+  tag: 11.4-r25
+  digest: sha256:2475c2382ae45ed05ce24a18f3eecdac12fac0b1a4195b20d3b0b3c21176e500
   eol: '2029-05-29T00:00:00+00:00'
 endpoints:
 - name: mariadb
